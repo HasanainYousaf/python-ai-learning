@@ -1082,6 +1082,68 @@ Complete Machine Learning Workflow Project.
 - Scikit-learn
 - SciPy
 
+## Day 32 – Advanced Unsupervised Clustering
 
+### Topics Covered
+
+1. **Gaussian Mixture Models (GMM)**
+   - GMM theory and soft clustering
+   - Expectation-Maximization (EM)
+   - Numerical example
+   - Python implementation
+
+2. **Mean Shift Clustering**
+   - Density-based clustering
+   - Bandwidth and density peaks
+   - Numerical example
+   - Python implementation
+
+3. **Spectral Clustering**
+   - Similarity matrix
+   - Degree matrix and graph Laplacian
+   - Eigenvectors and graph-based clustering
+   - Numerical example
+   - Python implementation
+
+4. **BIRCH Clustering**
+   - Clustering Feature (CF)
+   - CF Tree
+   - N, LS, SS and centroid calculations
+   - Python implementation
+
+5. **OPTICS Clustering**
+   - Core distance
+   - Reachability distance
+   - Reachability plot
+   - Python implementation
+
+6. **Affinity Propagation**
+   - Responsibility and availability
+   - Exemplars
+   - Numerical example
+   - Python implementation
+
+7. **HDBSCAN Clustering**
+   - Hierarchical density-based clustering
+   - Cluster stability and noise detection
+   - Numerical example
+   - Python implementation
+
+### Day 32 Python Files
+
+- `day32_01_gmm.py`
+- `day32_02_mean_shift.py`
+- `day32_03_spectral_clustering.py`
+- `day32_04_birch.py`
+- `day32_05_optics.py`
+- `day32_06_affinity_propagation.py`
+- `day32_07_hdbscan.py`
+
+### Assessment
+
+- Theory questions
+- Numerical problems
+- Python implementation questions
+- Final assessment completed
 
 
