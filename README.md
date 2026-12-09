@@ -1050,4 +1050,38 @@ Complete Machine Learning Workflow Project.
 **Status: Completed**
 
 
+## Day 31 – Unsupervised Machine Learning
+
+### Topics Covered
+1. Introduction to Unsupervised Learning
+2. Clustering
+3. K-Means Clustering
+4. K-Means Numerical Problems
+5. K-Means Python Implementation
+6. Hierarchical Clustering
+7. Hierarchical Clustering Numerical Problem
+8. Hierarchical Clustering Python Implementation
+9. DBSCAN Clustering
+10. DBSCAN Numerical Problem
+11. DBSCAN Python Implementation
+12. Principal Component Analysis (PCA)
+13. PCA Numerical Problem
+14. PCA Python Implementation
+15. Final Practice and Assessment
+
+### Python Files
+- `day31_01_kmeans.py`
+- `day31_02_hierarchical.py`
+- `day31_03_dbscan.py`
+- `day31_04_pca.py`
+
+### Libraries Used
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- SciPy
+
+
+
 
