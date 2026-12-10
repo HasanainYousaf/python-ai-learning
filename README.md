@@ -1147,3 +1147,33 @@ Complete Machine Learning Workflow Project.
 - Final assessment completed
 
 
+## Day 33 – Clustering Evaluation
+
+### Topics Covered
+
+1. Silhouette Score
+2. Davies-Bouldin Index
+3. Calinski-Harabasz Index
+4. Elbow Method
+5. Silhouette Method for Selecting K
+6. Comparing Clustering Evaluation Metrics
+7. Complete Clustering Evaluation Workflow
+
+### Practical Implementations
+
+- Silhouette Score using Scikit-learn
+- Davies-Bouldin Index calculation
+- Calinski-Harabasz Index calculation
+- Elbow Method visualization
+- Silhouette Method visualization
+- Comparing multiple clustering metrics
+- Complete K-Means evaluation workflow
+
+### Final Assessment
+
+- Theory questions
+- Numerical problems
+- Python programming questions
+
+
+
