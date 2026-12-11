@@ -1176,4 +1176,49 @@ Complete Machine Learning Workflow Project.
 - Python programming questions
 
 
+## Week 3 – Day 34: Anomaly Detection
+
+### Topics Covered
+
+1. Introduction to Anomaly Detection
+2. Types of Anomalies
+3. Statistical Methods for Anomaly Detection
+4. Z-Score Method
+5. Interquartile Range (IQR) Method
+6. Isolation Forest
+7. Local Outlier Factor (LOF)
+8. One-Class SVM
+9. DBSCAN for Anomaly Detection
+10. Comparing Anomaly Detection Algorithms
+11. Industrial Anomaly Detection Project
+12. Practical Assessment
+
+### Python Implementations
+
+- day34_01_z_score.py
+- day34_02_iqr.py
+- day34_03_isolation_forest.py
+- day34_04_lof.py
+- day34_05_one_class_svm.py
+- day34_06_dbscan_anomaly.py
+- day34_07_algorithm_comparison.py
+- day34_08_anomaly_detection_project.py
+
+### Skills Learned
+
+- Statistical anomaly detection
+- Outlier identification
+- Unsupervised machine learning
+- Isolation Forest and LOF
+- One-Class SVM
+- DBSCAN
+- Model comparison and evaluation
+- Industrial sensor anomaly detection
+- Model saving using Joblib
+
+### Project
+
+Industrial Machine Failure Detection using Isolation Forest.
+
+
 
